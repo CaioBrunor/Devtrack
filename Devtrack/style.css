@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #0d1117;
+  color: #c9d1d9;
+  line-height: 1.6;
+
+}
+
+.titulo-principal {
+  background-color: #0d1117;
+  text-align: center;
+  padding: 15px 20px 15px;
+  border-bottom: 1px solid #30363d;
+}
+
+.titulo-principal h1 {
+  font-size: 1.8rem;
+  color: #58a6ff;
+  max-width: 900px;
+  margin: 0 auto;
+  line-height: 1.4;
+}
+
+header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #161b22;
+  padding: 15px 0;
+  border-bottom: 1px solid #30363d;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 45px;
+  height: auto;
+}
+
+.logo span {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #58a6ff;
+  letter-spacing: 1px;
+}
+
+main {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.card {
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 10px;
+  padding: 25px;
+  margin-bottom: 30px;
+  box-shadow: 0 0 10px rgba(88, 166, 255, 0.1);
+}
+
+.card h2 {
+  color: #58a6ff;
+  margin-bottom: 15px;
+}
+
+.card ul {
+  margin: 10px 0 15px 20px;
+}
+
+.conteudo-img {
+  width: 100%;
+  max-width: 700px;
+  border-radius: 10px;
+  margin-top: 15px;
+  display: block;
+}
+p {
+  margin-bottom: 10px;
+}
+
+footer {
+  text-align: center;
+  background-color: #161b22;
+  color: #8b949e;
+  padding: 20px 0;
+  border-top: 1px solid #30363d;
+}
